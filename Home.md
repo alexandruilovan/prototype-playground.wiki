@@ -1,0 +1,1 @@
+Source article can be found [here](https://medium.com/salt-pepper/clone-objects-without-coupling-to-their-specific-classes-2009f846f71d)
